@@ -2,7 +2,7 @@
   <passageiros/>
   <todasAsCorridas>
     <Ex5.Corrida>
-      <id>1756756900328</id>
+      <id>1756819545010</id>
       <partida>Partida</partida>
       <destino>Chegada</destino>
       <passageiro>
@@ -13,14 +13,14 @@
       </passageiro>
     </Ex5.Corrida>
     <Ex5.Corrida>
-      <id>1756756900328</id>
+      <id>1756819545010</id>
       <partida>Partida2</partida>
       <destino>Chegada3</destino>
       <passageiro>
-        <nome>Lucia</nome>
-        <sexo>F</sexo>
-        <dataNasc>2000-03-01</dataNasc>
-        <email>Lucia@email.com</email>
+        <nome>Junior</nome>
+        <sexo>M</sexo>
+        <dataNasc>2004-10-10</dataNasc>
+        <email>Junior@email.com</email>
       </passageiro>
     </Ex5.Corrida>
   </todasAsCorridas>

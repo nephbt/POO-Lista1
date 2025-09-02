@@ -19,7 +19,7 @@ public class Persistencia {
     static {
         // Configuração de segurança: libera somente as classes que queremos
         xstream.addPermission(NoTypePermission.NONE); // remove permissões globais
-        xstream.allowTypes(new Class[] { CentralDeInfo.class, Passageiro.class, Corrida.class }); // libera CentralDeInfo e Passageiro
+        xstream.allowTypes(new Class[] { CentralDeInfo.class, Passageiro.class, Corrida.class }); // libera accesso a essas classes
     }
 
     public static void salvarCentral(CentralDeInfo central, String nomeArquivo) {
